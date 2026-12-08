@@ -12,7 +12,8 @@ Web app cài lên màn hình chính iPhone, giống app "Đa AI". Một file ind
 ## Bảo mật
 - Mã khóa (ít nhất 6 ký tự): Cài đặt → Đặt mã khóa. Dữ liệu trên máy được mã hóa AES-256 (khóa sinh từ mã bằng PBKDF2, 310.000 vòng). Không có mã thì không đọc được, kể cả khi lấy được file trong Safari.
 - Tự khóa khi rời app: ngay lập tức, 1, 5 hoặc 15 phút. Có nút Khóa ngay.
-- Nhập sai 5 lần trở lên phải chờ 30 giây, rồi lâu dần (tối đa 5 phút).
+- Nhập sai mã 5 lần liên tiếp: app khóa 5 tiếng, tải lại trang vẫn khóa.
+- Nhật ký truy cập (Cài đặt): ghi giờ, thiết bị của mỗi lần mở khóa đúng/sai. Khi mở khóa, nếu trước đó có người nhập sai, app hiện cảnh báo.
 - File sao lưu cũng được mã hóa bằng mã khóa; nhập lại phải gõ đúng mã.
 - Quên mã thì không khôi phục được, chỉ có thể xóa hết hoặc nhập từ file sao lưu.
 - Trang web không gửi dữ liệu đi đâu (đã chặn mọi kết nối ra ngoài bằng CSP). Đưa trang lên mạng chỉ là đưa phần mã, không có dữ liệu của anh.
